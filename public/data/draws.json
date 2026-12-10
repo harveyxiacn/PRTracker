@@ -1,6 +1,13 @@
 {
- "fetchedAt": "2026-12-08T00:32:36.541Z",
+ "fetchedAt": "2026-12-10T01:31:28.472Z",
  "draws": [
+  {
+   "number": 458,
+   "date": "2026-12-09",
+   "name": "Canadian Experience Class",
+   "size": 6000,
+   "crs": 550
+  },
   {
    "number": 457,
    "date": "2026-12-07",
@@ -413,13 +420,6 @@
    "name": "Provincial Nominee Program",
    "size": 264,
    "crs": 710
-  },
-  {
-   "number": 398,
-   "date": "2026-02-20",
-   "name": "Healthcare and Social Services Occupations, 2026-Version 3",
-   "size": 4000,
-   "crs": 467
   }
  ]
 }
