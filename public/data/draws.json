@@ -1,6 +1,13 @@
 {
- "fetchedAt": "2026-12-13T02:57:46.971Z",
+ "fetchedAt": "2026-12-15T08:41:35.657Z",
  "draws": [
+  {
+   "number": 459,
+   "date": "2026-12-14",
+   "name": "Skilled Military Recruits, 2026-Version 1",
+   "size": 2,
+   "crs": 367
+  },
   {
    "number": 458,
    "date": "2026-12-09",
@@ -413,13 +420,6 @@
    "name": "Canadian Experience Class",
    "size": 4000,
    "crs": 508
-  },
-  {
-   "number": 399,
-   "date": "2026-03-02",
-   "name": "Provincial Nominee Program",
-   "size": 264,
-   "crs": 710
   }
  ]
 }
