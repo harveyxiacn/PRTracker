@@ -1,6 +1,13 @@
 {
- "fetchedAt": "2026-12-15T08:41:35.657Z",
+ "fetchedAt": "2026-12-16T20:18:43.114Z",
  "draws": [
+  {
+   "number": 460,
+   "date": "2026-12-16",
+   "name": "French-Language proficiency 2026-Version 2",
+   "size": 3000,
+   "crs": 424
+  },
   {
    "number": 459,
    "date": "2026-12-14",
@@ -413,13 +420,6 @@
    "name": "French-Language proficiency 2026-Version 2",
    "size": 5500,
    "crs": 397
-  },
-  {
-   "number": 400,
-   "date": "2026-03-03",
-   "name": "Canadian Experience Class",
-   "size": 4000,
-   "crs": 508
   }
  ]
 }
