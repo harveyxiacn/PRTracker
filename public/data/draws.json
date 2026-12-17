@@ -1,6 +1,13 @@
 {
- "fetchedAt": "2026-12-16T20:18:43.114Z",
+ "fetchedAt": "2026-12-17T17:14:00.863Z",
  "draws": [
+  {
+   "number": 461,
+   "date": "2026-12-17",
+   "name": "Researchers with Canadian Work Experience, 2026-Version 2",
+   "size": 500,
+   "crs": 518
+  },
   {
    "number": 460,
    "date": "2026-12-16",
@@ -413,13 +420,6 @@
    "name": "Senior managers with Canadian Work Experience, 2026-Version 1",
    "size": 250,
    "crs": 429
-  },
-  {
-   "number": 401,
-   "date": "2026-03-04",
-   "name": "French-Language proficiency 2026-Version 2",
-   "size": 5500,
-   "crs": 397
   }
  ]
 }
